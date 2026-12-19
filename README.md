@@ -7,7 +7,7 @@ Fui **Analista de Qualidade** em contact center e agora uso **dados + IA** para 
 ### 💻 Linguagens
  
 <p>
-  <img src="https://skillicons.dev/icons?i=python,postgres,html,css,js&theme=light" alt="Python, SQL (PostgreSQL), HTML, CSS, JavaScript">
+  <img src="https://skillicons.dev/icons?i=java,python,postgres,html,css,js&theme=light" alt="Java, Python, SQL (PostgreSQL), HTML, CSS, JavaScript">
 </p>
  
 ### 🛠️ Ferramentas
@@ -28,4 +28,3 @@ Fui **Analista de Qualidade** em contact center e agora uso **dados + IA** para 
 </p>
  
 <sub>Desenvolvido por <b>1sJESz</b></sub>
- 
